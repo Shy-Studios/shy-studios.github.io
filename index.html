@@ -3,30 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shy Studios apps</title>
-<style>
-  :root { --bg:#f6f7f7; --fg:#1d2524; --muted:#56605e; --brand:#0f6e66; --card:#fff; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111615; --fg:#e4ebe9; --muted:#a3aead; --brand:#7fd3c8; --card:#1a2120; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:40px 16px; }
-  h1 { color:var(--brand); margin-bottom:4px; }
-  .card { background:var(--card); border-radius:16px; padding:20px; margin-top:24px; }
-  a { color:var(--brand); }
-  p.muted { color:var(--muted); }
-</style>
+<title>Shy Studios – simple Android apps made in India</title>
+<meta name="description" content="Simple, offline Android apps made in India by Shy Studios.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-<main>
-  <h1>Shy Studios</h1>
-  <p class="muted">Simple, offline Android apps made in India.</p>
-  <div class="card">
-    <h2>Ghar Diary – Maid Salary App</h2>
-    <p>Track your house help's leaves, advances and monthly salary, and share a payslip on WhatsApp.
-       English, हिंदी and मराठी. Works offline, no login.</p>
-    <p><a href="https://play.google.com/store/apps/details?id=com.shystudios.ghardiary">Get it on Google Play</a> ·
-       <a href="ghar-diary/privacy.html">Privacy policy</a></p>
-  </div>
-  <p class="muted">Contact: <a href="mailto:shystudios-support@googlegroups.com">shystudios-support@googlegroups.com</a></p>
+<body data-title-key="home_title">
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="./"><span style="width: 40px; height: 40px; border-radius: 10px; background: #0F6E66; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800">S</span>Shy Studios</a>
+<span style="flex: 1 1 auto"></span>
+<div class="langs" role="group" aria-label="Language / भाषा">
+<a data-lang="en" href="?lang=en">English</a><a data-lang="hi" href="?lang=hi">हिंदी</a><a data-lang="mr" href="?lang=mr">मराठी</a>
+</div>
+</div>
+</header>
+
+<main id="main">
+<section class="hero">
+<div class="wrap" style="padding-bottom: 24px">
+<div class="hero-text">
+<h1 data-t="home_h1">Simple, offline apps made in India</h1>
+<p class="lead" data-t="home_lead">Small apps that do one job well, in your language, without a login.</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top: 16px">
+<div class="wrap">
+<h2 class="title" style="text-align: left; margin-bottom: 20px" data-t="home_apps">Our apps</h2>
+<div class="grid">
+<div class="card" style="flex-direction: row; gap: 18px; align-items: flex-start">
+<img src="assets/icon-192.png" width="72" height="72" alt="" style="flex: none; border-radius: 18px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3>Ghar Diary</h3>
+<p data-t="gd_card_p">Track your house help's leaves, advances and monthly salary, and share a payslip on WhatsApp. English, हिंदी and मराठी. Works offline, no login.</p>
+<div class="row">
+<a class="btn btn-primary keep-lang" href="ghar-diary/" data-t="more_info">Learn more</a>
+<a class="keep-lang" href="ghar-diary/privacy.html" data-t="foot_privacy">Privacy policy</a>
+</div>
+</div>
+</div>
+</div>
+<p class="sub" style="text-align: left; margin: 24px 0 0" data-t="more_soon">More apps are on the way.</p>
+</div>
+</section>
 </main>
+
+<footer>
+<div class="wrap">
+<div><div class="name">Shy Studios</div><div data-t="foot_tag">Simple, offline Android apps made in India.</div></div>
+<nav aria-label="Footer"><a href="mailto:shystudios-support@googlegroups.com">shystudios-support@googlegroups.com</a></nav>
+<div class="legal" data-t="legal">© 2026 Shy Studios. Ghar Diary™ and Shy Studios™. Google Play is a trademark of Google LLC.</div>
+</div>
+</footer>
+<script src="assets/i18n.js"></script>
 </body>
 </html>

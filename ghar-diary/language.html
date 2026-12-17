@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask for your language – Ghar Diary</title>
+<meta name="description" content="Tell us which language you want Ghar Diary in next.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-title-key="lr_title">
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header class="top">
+<div class="wrap">
+<a class="brand keep-lang" href="./"><img src="../assets/icon-192.png" alt="">Ghar Diary</a>
+<span style="flex: 1 1 auto"></span>
+<div class="langs" role="group" aria-label="Language / भाषा">
+<a data-lang="en" href="?lang=en">English</a><a data-lang="hi" href="?lang=hi">हिंदी</a><a data-lang="mr" href="?lang=mr">मराठी</a>
+</div>
+</div>
+</header>
+
+<main id="main" class="narrow">
+<div id="ask">
+<h1 data-t="lr_h1">Ask for your language</h1>
+<p class="lead" style="font-size: 16px; margin: 8px 0 18px" data-t="lr_intro">Ghar Diary is in English, हिंदी and मराठी. Tell us which language you want next. We add languages that people ask for.</p>
+<form id="req" class="form-card" novalidate>
+<label class="field"><span data-t="lr_lang">Which language?</span>
+<input type="text" id="f-lang" name="language" maxlength="60" autocomplete="off" required placeholder="For example: Tamil" data-t-attr="placeholder:lr_lang_hint"></label>
+<p id="f-need" class="note" style="color: #A63D2B" role="alert" hidden data-t="lr_need">Please type a language.</p>
+<fieldset>
+<legend data-t="lr_help">Can you help check the translation?</legend>
+<div class="choice">
+<label><input type="radio" name="help" value="yes" checked><span data-t="yes">Yes</span></label>
+<label><input type="radio" name="help" value="no"><span data-t="no">No</span></label>
+</div>
+</fieldset>
+<label class="field"><span data-t="lr_country">Your country (optional)</span>
+<input type="text" id="f-country" name="country" maxlength="60" autocomplete="off" placeholder="Type your country" data-t-attr="placeholder:lr_country_hint"></label>
+<div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" id="f-hp" name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn btn-primary" type="submit" style="min-height: 56px; border-radius: 28px" data-t="lr_send">Send</button>
+<p class="note"><svg style="flex: none; margin-top: 2px" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-t="lr_private">No sign-in needed. We only get what you type here.</span></p>
+<p class="note" id="email-note" hidden data-t="lr_email_note">Send opens your email app with this request filled in.</p>
+</form>
+</div>
+
+<div id="thanks" class="form-card" style="align-items: center; text-align: center; padding: 32px 22px" hidden tabindex="-1">
+<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#E2F0EE"/><path d="M20 33l8 8 16-18" fill="none" stroke="#0F6E66" stroke-width="4"/></svg>
+<h1 style="font-size: 26px" data-t="lr_thanks">Thank you!</h1>
+<p style="margin: 0; color: #3F4447" data-t="lr_thanks_p">We have your request. When enough people ask for a language, we add it in an app update.</p>
+<a class="btn btn-outline keep-lang" href="./" data-t="lr_back">Back to Ghar Diary</a>
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<div><div class="name">Shy Studios</div><div data-t="foot_tag">Simple, offline Android apps made in India.</div></div>
+<nav aria-label="Footer"><a class="keep-lang" href="privacy.html" data-t="foot_privacy">Privacy policy</a></nav>
+<div class="legal" data-t="legal">© 2026 Shy Studios. Ghar Diary™ and Shy Studios™. Google Play is a trademark of Google LLC.</div>
+</div>
+</footer>
+<script src="../assets/i18n.js"></script>
+<script>
+/* Where requests go.
+   FORM_ACTION and the three entry ids come from the owner's private Google Form ("Get pre-filled link").
+   While they are empty, Send opens the visitor's email app instead (support Google Group). */
+var FORM_ACTION = "";            // e.g. https://docs.google.com/forms/d/e/<form id>/formResponse
+var ENTRY = { language: "", help: "", country: "" };   // e.g. "entry.123456789"
+var SUPPORT = "shystudios-support@googlegroups.com";
+
+(function () {
+  var t = window.SiteLang.t, lang = window.SiteLang.lang;
+  var q = new URLSearchParams(location.search);
+  var langBox = document.getElementById("f-lang"), countryBox = document.getElementById("f-country");
+  var useForm = FORM_ACTION !== "" && ENTRY.language !== "";
+  document.getElementById("email-note").hidden = useForm;
+
+  // The app can fill the boxes: language.html?l=Tamil&c=AE
+  if (q.get("l")) langBox.value = q.get("l").slice(0, 60);
+  var c = q.get("c");
+  if (c) {
+    var name = c;
+    if (/^[A-Za-z]{2}$/.test(c) && window.Intl && Intl.DisplayNames) {
+      try { name = new Intl.DisplayNames([lang], { type: "region" }).of(c.toUpperCase()) || c; } catch (e) {}
+    }
+    countryBox.value = name.slice(0, 60);
+  }
+
+  function done() {
+    document.getElementById("ask").hidden = true;
+    var th = document.getElementById("thanks"); th.hidden = false; th.focus();
+  }
+
+  document.getElementById("req").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var language = langBox.value.trim();
+    document.getElementById("f-need").hidden = language !== "";
+    if (!language) { langBox.focus(); return; }
+    if (document.getElementById("f-hp").value) { done(); return; }   // a bot filled the hidden box
+    var help = document.querySelector("input[name=help]:checked").value;
+    var country = countryBox.value.trim();
+    if (useForm) {
+      var data = new FormData();
+      data.append(ENTRY.language, language);
+      if (ENTRY.help) data.append(ENTRY.help, help === "yes" ? "Yes" : "No");
+      if (ENTRY.country) data.append(ENTRY.country, country);
+      fetch(FORM_ACTION, { method: "POST", mode: "no-cors", body: data }).then(done, done);
+    } else {
+      var body = "Please add this language to Ghar Diary: " + language + "\nI can help check the translation: " + help + "\nCountry: " + (country || "-");
+      location.href = "mailto:" + SUPPORT + "?subject=" + encodeURIComponent("Ghar Diary: please add " + language) + "&body=" + encodeURIComponent(body);
+      setTimeout(done, 800);
+    }
+  });
+})();
+</script>
+</body>
+</html>
