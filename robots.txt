@@ -1,0 +1,16 @@
+# Shy Studios website. Search engines and AI search/answer tools may read it,
+# so people can find our apps. AI training crawlers may not.
+
+# AI training: no
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
+
+# Everyone else (search engines, AI search and answer tools): yes
+User-agent: *
+Allow: /
