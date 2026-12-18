@@ -26,7 +26,8 @@
       f3_h: "Advances never forgotten", f3_p: "Note an advance once. The app shows what is still to be taken back.",
       f4_h: "Payslip on WhatsApp", f4_p: "A clear payslip in English, हिंदी or मराठी, ready to share. No arguments about the amount.",
       f5_h: "Gentle reminders", f5_p: "An evening check \u201cDid everyone come?\u201d and a reminder on salary day. Only if you turn them on.",
-      f6_h: "Works where you live", f6_p: "₹ or 30 other currencies, any phone number, and the app in English, हिंदी or मराठी.",
+      money_h: "Your money, your way", money_p: "Pick from 30 currencies. Salaries, advances and payslips all show in yours.", money_yours: "yours", money_more: "+{n} more", money_less: "Show less", not_here: "Ghar Diary isn't available in your country yet.",
+      f6_h: "Works where you live", f6_p: "30 currencies, any phone number, and the app in English, हिंदी or मराठी.",
       how_h: "How it works",
       s1_h: "Add your helper", s1_p: "Name, work and monthly salary. That's enough to start.",
       s2_h: "Mark only the leaves", s2_p: "Every other day counts as present. A few seconds a week.",
@@ -35,16 +36,16 @@
       lang_p: "Switch any time; the payslip can be in a different language from the app. More languages are coming, chosen by what people ask for.",
       lang_btn: "Don't see your language? Ask for it",
       faq_h: "Questions people ask",
-      q1: "Is Ghar Diary free?", a1: "Yes. The app is free with a small ad at the bottom of the screen, and no ads at all in your first 10 days. A few extras, like a PDF payslip or more than 3 helpers, open after a short ad that you choose to watch.",
+      q1: "Is Ghar Diary free?", a1: "Yes. It starts with no ads. After that there is one small ad at the bottom of the screen, and never pop-up ads. A few extras, like a PDF payslip or more than 3 helpers, open after a short ad that you choose to watch.",
       q2: "Where are my records kept?", a2: "Only on your phone. Names, salaries, leaves and advances are never sent to us. You can save a backup file and restore it on a new phone.",
       q3: "How are leaves taken off the salary?", a3: "You choose how many free leaves a helper gets each month. Leaves beyond that are taken off at one day's pay; a half day counts as half.",
       q4: "Can I use it outside India?", a4: "Yes. Pick your money sign from 30 currencies and use any phone number with its country code. The app starts in English outside India.",
       q5: "How do I change the language?", a5: "Tap the globe at the top of Home, or go to Settings \u2192 App language. The payslip can be sent in another language from the payslip screen.",
       cta_h: "Start your Ghar Diary today", cta_p: "Free on Google Play. Takes a minute to set up.",
-      foot_tag: "Simple, offline Android apps made in India.", foot_privacy: "Privacy policy", foot_ask: "Ask for your language",
+      made_in: "Made in India", foot_tag: "Simple, offline Android apps that do one job well.", foot_privacy: "Privacy policy", foot_ask: "Ask for your language",
       legal: "\u00a9 2026 Shy Studios. Ghar Diary\u2122 and Shy Studios\u2122. Google Play is a trademark of Google LLC.",
-      home_title: "Shy Studios – simple Android apps made in India", home_desc: "Simple, offline Android apps made in India by Shy Studios.",
-      home_h1: "Simple, offline apps made in India", home_lead: "Small apps that do one job well, in your language, without a login.",
+      home_title: "Shy Studios – simple, offline Android apps", home_desc: "Simple, offline Android apps by Shy Studios that do one job well.",
+      home_h1: "Simple, offline Android apps", home_lead: "Small apps that do one job well, in your language, without a login.",
       home_apps: "Our apps", gd_card_p: "Track your house help's leaves, advances and monthly salary, and share a payslip on WhatsApp. English, हिंदी and मराठी. Works offline, no login.",
       more_info: "Learn more", more_soon: "More apps are on the way.",
       lr_title: "Ask for your language – Ghar Diary", lr_h1: "Ask for your language",
@@ -79,7 +80,8 @@
       f3_h: "पेशगी कभी नहीं भूलें", f3_p: "पेशगी एक बार लिखें। ऐप बताता है कि कितनी वापस लेनी बाकी है।",
       f4_h: "WhatsApp पर वेतन पर्ची", f4_p: "English, हिंदी या मराठी में साफ़ वेतन पर्ची, भेजने के लिए तैयार। रकम पर कोई बहस नहीं।",
       f5_h: "हल्के रिमाइंडर", f5_p: "शाम को \u201cक्या सब आए?\u201d और वेतन के दिन याद दिलाना। सिर्फ़ अगर आप चालू करें।",
-      f6_h: "जहाँ भी आप रहें", f6_p: "₹ या 30 और मुद्राएँ, कोई भी फ़ोन नंबर, और ऐप English, हिंदी या मराठी में।",
+      money_h: "आपकी अपनी मुद्रा में", money_p: "30 मुद्राओं में से अपनी चुनें। वेतन, पेशगी और पर्ची सब उसी में दिखते हैं।", money_yours: "आपकी", money_more: "+{n} और", money_less: "कम दिखाएँ", not_here: "Ghar Diary अभी आपके देश में उपलब्ध नहीं है।",
+      f6_h: "जहाँ भी आप रहें", f6_p: "30 मुद्राएँ, कोई भी फ़ोन नंबर, और ऐप English, हिंदी या मराठी में।",
       how_h: "कैसे काम करता है",
       s1_h: "अपना सहायक जोड़ें", s1_p: "नाम, काम और महीने का वेतन। शुरू करने के लिए इतना काफ़ी है।",
       s2_h: "सिर्फ़ छुट्टियाँ लगाएँ", s2_p: "बाकी हर दिन हाज़िर माना जाता है। हफ़्ते में कुछ सेकंड।",
@@ -88,16 +90,16 @@
       lang_p: "कभी भी भाषा बदलें; वेतन पर्ची ऐप से अलग भाषा में भी भेज सकते हैं। और भाषाएँ आ रही हैं, लोगों की माँग के हिसाब से।",
       lang_btn: "अपनी भाषा नहीं दिखी? माँगें",
       faq_h: "लोग क्या पूछते हैं",
-      q1: "क्या Ghar Diary मुफ़्त है?", a1: "हाँ। ऐप मुफ़्त है, स्क्रीन के नीचे एक छोटा विज्ञापन दिखता है, और पहले 10 दिन कोई विज्ञापन नहीं। कुछ अतिरिक्त चीज़ें, जैसे PDF पर्ची या 3 से ज़्यादा सहायक, एक छोटा विज्ञापन देखकर खुलती हैं, सिर्फ़ जब आप चाहें।",
+      q1: "क्या Ghar Diary मुफ़्त है?", a1: "हाँ। शुरुआत में कोई विज्ञापन नहीं। उसके बाद स्क्रीन के नीचे सिर्फ़ एक छोटा विज्ञापन, और कभी पॉप-अप विज्ञापन नहीं। कुछ अतिरिक्त चीज़ें, जैसे PDF पर्ची या 3 से ज़्यादा सहायक, एक छोटा विज्ञापन देखकर खुलती हैं, सिर्फ़ जब आप चाहें।",
       q2: "मेरा रिकॉर्ड कहाँ रहता है?", a2: "सिर्फ़ आपके फ़ोन में। नाम, वेतन, छुट्टियाँ और पेशगी हमें कभी नहीं भेजे जाते। आप बैकअप फ़ाइल सहेजकर नए फ़ोन में वापस ला सकते हैं।",
       q3: "छुट्टियाँ वेतन से कैसे कटती हैं?", a3: "आप तय करते हैं कि सहायक को हर महीने कितनी मुफ़्त छुट्टियाँ मिलें। उससे ज़्यादा हर छुट्टी पर एक दिन का वेतन कटता है; आधा दिन आधा गिना जाता है।",
       q4: "क्या भारत के बाहर इस्तेमाल कर सकते हैं?", a4: "हाँ। 30 मुद्राओं में से अपना चिह्न चुनें और देश कोड के साथ कोई भी फ़ोन नंबर लिखें। भारत के बाहर ऐप English में शुरू होता है।",
       q5: "भाषा कैसे बदलें?", a5: "होम के ऊपर ग्लोब वाला बटन दबाएँ, या सेटिंग्स \u2192 ऐप की भाषा में जाएँ। वेतन पर्ची, पर्ची वाली स्क्रीन से दूसरी भाषा में भेजी जा सकती है।",
       cta_h: "आज ही अपनी Ghar Diary शुरू करें", cta_p: "Google Play पर मुफ़्त। शुरू करने में एक मिनट।",
-      foot_tag: "भारत में बने आसान, बिना इंटरनेट चलने वाले Android ऐप।", foot_privacy: "गोपनीयता नीति", foot_ask: "अपनी भाषा माँगें",
+      made_in: "भारत में बना", foot_tag: "आसान, बिना इंटरनेट चलने वाले Android ऐप, जो एक काम अच्छे से करते हैं।", foot_privacy: "गोपनीयता नीति", foot_ask: "अपनी भाषा माँगें",
       legal: "\u00a9 2026 Shy Studios. Ghar Diary\u2122 और Shy Studios\u2122. Google Play, Google LLC का ट्रेडमार्क है।",
-      home_title: "Shy Studios – भारत में बने आसान Android ऐप", home_desc: "Shy Studios के भारत में बने आसान, बिना इंटरनेट चलने वाले Android ऐप।",
-      home_h1: "भारत में बने आसान, बिना इंटरनेट वाले ऐप", home_lead: "छोटे ऐप जो एक काम अच्छे से करते हैं, आपकी भाषा में, बिना लॉगिन।",
+      home_title: "Shy Studios – आसान, बिना इंटरनेट वाले Android ऐप", home_desc: "Shy Studios के आसान, बिना इंटरनेट चलने वाले Android ऐप।",
+      home_h1: "आसान, बिना इंटरनेट वाले Android ऐप", home_lead: "छोटे ऐप जो एक काम अच्छे से करते हैं, आपकी भाषा में, बिना लॉगिन।",
       home_apps: "हमारे ऐप", gd_card_p: "घरेलू सहायक की छुट्टियाँ, पेशगी और महीने का वेतन रखें, और WhatsApp पर वेतन पर्ची भेजें। English, हिंदी और मराठी। बिना इंटरनेट, बिना लॉगिन।",
       more_info: "और जानें", more_soon: "और ऐप जल्द आ रहे हैं।",
       lr_title: "अपनी भाषा माँगें – Ghar Diary", lr_h1: "अपनी भाषा माँगें",
@@ -132,7 +134,8 @@
       f3_h: "उचल कधीच विसरू नका", f3_p: "उचल एकदा नोंदवा. किती परत घ्यायची बाकी आहे ते ॲप दाखवते.",
       f4_h: "WhatsApp वर पगार पावती", f4_p: "English, हिंदी किंवा मराठीत स्पष्ट पावती, पाठवायला तयार. रकमेवरून वाद नाही.",
       f5_h: "हलकी आठवण", f5_p: "संध्याकाळी \u201cसगळे आले का?\u201d आणि पगाराच्या दिवशी आठवण. तुम्ही चालू केली तरच.",
-      f6_h: "तुम्ही कुठेही राहा", f6_p: "₹ किंवा आणखी 30 चलने, कोणताही फोन नंबर, आणि ॲप English, हिंदी किंवा मराठीत.",
+      money_h: "तुमच्या स्वतःच्या चलनात", money_p: "30 चलनांमधून तुमचे निवडा. पगार, उचल आणि पावती सगळे त्यातच दिसते.", money_yours: "तुमचे", money_more: "+{n} आणखी", money_less: "कमी दाखवा", not_here: "Ghar Diary अजून तुमच्या देशात उपलब्ध नाही.",
+      f6_h: "तुम्ही कुठेही राहा", f6_p: "30 चलने, कोणताही फोन नंबर, आणि ॲप English, हिंदी किंवा मराठीत.",
       how_h: "कसे वापरायचे",
       s1_h: "तुमचा मदतनीस जोडा", s1_p: "नाव, काम आणि महिन्याचा पगार. सुरुवातीला एवढेच पुरे.",
       s2_h: "फक्त रजा नोंदवा", s2_p: "बाकी प्रत्येक दिवस हजर मानला जातो. आठवड्यात काही सेकंद.",
@@ -141,16 +144,16 @@
       lang_p: "कधीही भाषा बदला; पगार पावती ॲपपेक्षा वेगळ्या भाषेतही पाठवता येते. आणखी भाषा येत आहेत, लोकांच्या मागणीनुसार.",
       lang_btn: "तुमची भाषा दिसत नाही? मागा",
       faq_h: "लोक काय विचारतात",
-      q1: "Ghar Diary मोफत आहे का?", a1: "हो. ॲप मोफत आहे, स्क्रीनच्या खाली एक छोटी जाहिरात दिसते, आणि पहिले 10 दिवस एकही जाहिरात नाही. काही जास्तीच्या गोष्टी, जसे PDF पावती किंवा 3 पेक्षा जास्त मदतनीस, तुम्ही निवडलेली छोटी जाहिरात पाहून उघडतात.",
+      q1: "Ghar Diary मोफत आहे का?", a1: "हो. सुरुवातीला एकही जाहिरात नाही. त्यानंतर स्क्रीनच्या खाली फक्त एक छोटी जाहिरात, आणि कधीही पॉप-अप जाहिरात नाही. काही जास्तीच्या गोष्टी, जसे PDF पावती किंवा 3 पेक्षा जास्त मदतनीस, तुम्ही निवडलेली छोटी जाहिरात पाहून उघडतात.",
       q2: "माझ्या नोंदी कुठे राहतात?", a2: "फक्त तुमच्या फोनमध्ये. नावे, पगार, रजा आणि उचल आम्हाला कधीच पाठवल्या जात नाहीत. बॅकअप फाइल जतन करून नवीन फोनमध्ये परत आणता येते.",
       q3: "रजा पगारातून कशा कापल्या जातात?", a3: "मदतनीसाला दर महिन्याला किती मोफत रजा मिळतील ते तुम्ही ठरवता. त्यापेक्षा जास्त प्रत्येक रजेला एका दिवसाचा पगार कापला जातो; अर्धा दिवस अर्धा मोजला जातो.",
       q4: "भारताबाहेर वापरता येईल का?", a4: "हो. 30 चलनांमधून तुमचे चिन्ह निवडा आणि देश कोडसह कोणताही फोन नंबर लिहा. भारताबाहेर ॲप English मध्ये सुरू होते.",
       q5: "भाषा कशी बदलायची?", a5: "होमच्या वरचे ग्लोबचे बटण दाबा, किंवा सेटिंग्ज \u2192 ॲपची भाषा मध्ये जा. पगार पावती, पावतीच्या स्क्रीनवरून दुसऱ्या भाषेत पाठवता येते.",
       cta_h: "आजच तुमची Ghar Diary सुरू करा", cta_p: "Google Play वर मोफत. सुरू करायला एक मिनिट.",
-      foot_tag: "भारतात बनलेली सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स.", foot_privacy: "गोपनीयता धोरण", foot_ask: "तुमची भाषा मागा",
+      made_in: "भारतात बनलेले", foot_tag: "एक काम चांगले करणारी सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स.", foot_privacy: "गोपनीयता धोरण", foot_ask: "तुमची भाषा मागा",
       legal: "\u00a9 2026 Shy Studios. Ghar Diary\u2122 आणि Shy Studios\u2122. Google Play हा Google LLC चा ट्रेडमार्क आहे.",
-      home_title: "Shy Studios – भारतात बनलेली सोपी Android ॲप्स", home_desc: "Shy Studios ची भारतात बनलेली सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स.",
-      home_h1: "भारतात बनलेली सोपी, इंटरनेटशिवाय चालणारी ॲप्स", home_lead: "एक काम चांगले करणारी छोटी ॲप्स, तुमच्या भाषेत, लॉगिनशिवाय.",
+      home_title: "Shy Studios – सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स", home_desc: "Shy Studios ची सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स.",
+      home_h1: "सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स", home_lead: "एक काम चांगले करणारी छोटी ॲप्स, तुमच्या भाषेत, लॉगिनशिवाय.",
       home_apps: "आमची ॲप्स", gd_card_p: "मदतनीसांच्या रजा, उचल आणि महिन्याचा पगार नोंदवा, आणि WhatsApp वर पगार पावती पाठवा. English, हिंदी आणि मराठी. इंटरनेटशिवाय, लॉगिनशिवाय.",
       more_info: "अधिक माहिती", more_soon: "आणखी ॲप्स लवकरच येत आहेत.",
       lr_title: "तुमची भाषा मागा – Ghar Diary", lr_h1: "तुमची भाषा मागा",
@@ -188,6 +191,37 @@
     });
   });
   if (document.body.dataset.titleKey && t[document.body.dataset.titleKey]) document.title = t[document.body.dataset.titleKey];
+
+  // The English / हिंदी / मराठी switch shows only where people use these languages (owner, 18 Dec 2026):
+  // India, Nepal and Bhutan by time zone, a phone or browser set to Hindi or Marathi, or a Hindi/Marathi
+  // page already open. Elsewhere it is hidden (the ?lang= address still works). Nothing is saved or sent.
+  var zone = "";
+  try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+  var southAsia = /^Asia\/(Kolkata|Calcutta|Kathmandu|Katmandu|Thimphu|Thimbu)$/.test(zone);
+  var knownPlace = zone !== "" && !/^(Etc\/|UTC|GMT|Universal|Zulu)/.test(zone);
+  var speaks = (navigator.languages || [navigator.language || ""]).some(function (l) {
+    var c = String(l).slice(0, 2).toLowerCase(); return c === "hi" || c === "mr";
+  });
+  if (knownPlace && !southAsia && !speaks && lang === "en") {
+    document.querySelectorAll(".langs").forEach(function (el) { el.hidden = true; });
+  }
+
+  // "Made in India" badge (owner, 18 Dec 2026): only for visitors in India (time zone) or using Marathi
+  // (page or phone). Hindi alone doesn't count: it is also used outside India. Search and AI bots get the
+  // neutral page. Nothing is saved or sent.
+  var inIndia = /^Asia\/(Kolkata|Calcutta)$/.test(zone);
+  var marathi = lang === "mr" || (navigator.languages || [navigator.language || ""]).some(function (l) {
+    return String(l).slice(0, 2).toLowerCase() === "mr";
+  });
+  if (inIndia || marathi) {
+    var flag = '<svg class="flag" width="18" height="12" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/>' +
+      '<rect width="30" height="6.67" fill="#FF9933"/><rect y="13.33" width="30" height="6.67" fill="#138808"/>' +
+      '<circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width="0.8"/></svg>';
+    document.querySelectorAll("[data-made-in]").forEach(function (el) {
+      el.innerHTML = flag + "<span>" + (t.made_in || "Made in India") + "</span>";
+      el.hidden = false;
+    });
+  }
 
   // The language switch: mark the current one, keep the rest of the address.
   document.querySelectorAll(".langs a[data-lang]").forEach(function (a) {

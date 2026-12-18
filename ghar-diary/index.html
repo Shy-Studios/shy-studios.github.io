@@ -40,11 +40,13 @@
 <a class="play" href="https://play.google.com/store/apps/details?id=com.shystudios.ghardiary"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3.5v17l14-8.5z"/></svg><span><small data-t="play_small">GET IT ON</small><b>Google Play</b></span></a>
 <a class="btn btn-outline" href="#how" data-t="see_how">See how it works</a>
 </div>
+<p class="not-here" data-not-here hidden>Ghar Diary isn't available in your country yet.</p>
 <ul class="ticks">
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-t="tick_free">Free</span></li>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-t="tick_offline">Works offline</span></li>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span data-t="tick_nologin">No login</span></li>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>English · हिंदी · मराठी</span></li>
+<li class="made-in-tick" data-made-in hidden></li>
 </ul>
 </div>
 <div class="hero-phones">
@@ -75,7 +77,13 @@
 <div class="card"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2" aria-hidden="true"><path d="M7 5h10M7 9.5h10M9 5c3.5 0 5.5 1.5 5.5 4.5S12.5 14 9 14l6.5 6"/></svg><h3 data-t="f3_h">Advances never forgotten</h3><p data-t="f3_p">Note an advance once. The app shows what is still to be taken back.</p></div>
 <div class="card"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><h3 data-t="f4_h">Payslip on WhatsApp</h3><p data-t="f4_p">A clear payslip in English, हिंदी or मराठी, ready to share. No arguments about the amount.</p></div>
 <div class="card"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><h3 data-t="f5_h">Gentle reminders</h3><p data-t="f5_p">An evening check “Did everyone come?” and a reminder on salary day. Only if you turn them on.</p></div>
-<div class="card"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3 data-t="f6_h">Works where you live</h3><p data-t="f6_p">₹ or 30 other currencies, any phone number, and the app in English, हिंदी or मराठी.</p></div>
+<div class="card"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F6E66" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3 data-t="f6_h">Works where you live</h3><p data-t="f6_p">30 currencies, any phone number, and the app in English, हिंदी or मराठी.</p></div>
+</div>
+<div class="money">
+<h3 data-t="money_h">Your money, your way</h3>
+<p data-t="money_p">Pick from 30 currencies. Salaries, advances and payslips all show in yours.</p>
+<div class="chips" id="money-row"><span class="chip chip-own">₹ INR</span><span class="chip">AED</span><span class="chip">SAR</span><span class="chip">S$ SGD</span><span class="chip">$ USD</span><span class="chip">+25 more</span></div>
+<div class="chips" id="money-all" hidden></div>
 </div>
 </div>
 </section>
@@ -104,7 +112,7 @@
 <div class="wrap">
 <h2 class="title" style="margin-bottom: 28px" data-t="faq_h">Questions people ask</h2>
 <div class="faq">
-<details open><summary data-t="q1">Is Ghar Diary free?</summary><p data-t="a1">Yes. The app is free with a small ad at the bottom of the screen, and no ads at all in your first 10 days. A few extras, like a PDF payslip or more than 3 helpers, open after a short ad that you choose to watch.</p></details>
+<details open><summary data-t="q1">Is Ghar Diary free?</summary><p data-t="a1">Yes. It starts with no ads. After that there is one small ad at the bottom of the screen, and never pop-up ads. A few extras, like a PDF payslip or more than 3 helpers, open after a short ad that you choose to watch.</p></details>
 <details><summary data-t="q2">Where are my records kept?</summary><p data-t="a2">Only on your phone. Names, salaries, leaves and advances are never sent to us. You can save a backup file and restore it on a new phone.</p></details>
 <details><summary data-t="q3">How are leaves taken off the salary?</summary><p data-t="a3">You choose how many free leaves a helper gets each month. Leaves beyond that are taken off at one day's pay; a half day counts as half.</p></details>
 <details><summary data-t="q4">Can I use it outside India?</summary><p data-t="a4">Yes. Pick your money sign from 30 currencies and use any phone number with its country code. The app starts in English outside India.</p></details>
@@ -120,6 +128,7 @@
 <h2 data-t="cta_h">Start your Ghar Diary today</h2>
 <p data-t="cta_p">Free on Google Play. Takes a minute to set up.</p>
 <a class="play" href="https://play.google.com/store/apps/details?id=com.shystudios.ghardiary"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3.5v17l14-8.5z"/></svg><span><small data-t="play_small">GET IT ON</small><b>Google Play</b></span></a>
+<p class="not-here" data-not-here hidden>Ghar Diary isn't available in your country yet.</p>
 </div>
 </div>
 </section>
@@ -127,7 +136,7 @@
 
 <footer>
 <div class="wrap">
-<div><div class="name">Shy Studios</div><div data-t="foot_tag">Simple, offline Android apps made in India.</div></div>
+<div><div class="name">Shy Studios <span class="made-in-foot" data-made-in hidden></span></div><div data-t="foot_tag">Simple, offline Android apps that do one job well.</div></div>
 <nav aria-label="Footer">
 <a class="keep-lang" href="privacy.html" data-t="foot_privacy">Privacy policy</a>
 <a class="keep-lang" href="language.html" data-t="foot_ask">Ask for your language</a>
@@ -137,5 +146,6 @@
 </div>
 </footer>
 <script src="../assets/i18n.js"></script>
+<script src="../assets/currency.js"></script>
 </body>
 </html>

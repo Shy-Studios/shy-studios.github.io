@@ -103,3 +103,28 @@ fieldset { border: 0; margin: 0; padding: 0; } legend { font-size: 15px; font-we
 .narrow { max-width: 560px; margin: 0 auto; padding: 28px 20px 32px; display: flex; flex-direction: column; gap: 18px; }
 .narrow h1 { font-size: 30px; }
 [hidden] { display: none !important; }
+
+/* Currency row (Ghar Diary page): the visitor's own currency first and bigger. */
+.money { margin-top: 28px; padding: 22px 24px; border-radius: 20px; background: var(--card); box-shadow: 0 0 0 1px var(--line); }
+.money h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.money p { margin: 0 0 14px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips + .chips { margin-top: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--brand-soft); color: var(--fg); font: inherit; font-size: .95rem; border: 0; white-space: nowrap; }
+.chip-own { background: var(--brand); color: #fff; font-weight: 700; font-size: 1.1rem; padding: 8px 16px; }
+.chip-own small { font-weight: 500; font-size: .75rem; opacity: .85; }
+.chip-more { background: transparent; color: var(--brand); font-weight: 600; cursor: pointer; box-shadow: inset 0 0 0 1.5px var(--brand); }
+.chip-more:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.not-here { margin: 12px 0 0; padding: 8px 12px; border-radius: 10px; background: #FFF4E5; color: #6B4300; font-size: .95rem; display: inline-block; }
+.not-here[hidden], .chips[hidden] { display: none; }
+.langs[hidden] { display: none; }
+.brand img.logo { width: auto; height: 40px; border-radius: 0; }
+/* "Made in India" badge: only filled in and shown for India / Marathi (assets/i18n.js). */
+[data-made-in] { display: inline-flex; align-items: center; gap: 6px; }
+[data-made-in][hidden] { display: none; }
+[data-made-in] .flag { border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex: none; }
+.made-in { margin: 14px 0 0; padding: 6px 12px; border-radius: 999px; background: var(--card); box-shadow: 0 0 0 1px var(--line); font-size: 14px; font-weight: 600; color: var(--text2); }
+.made-in-foot { margin-left: 8px; font-size: 13px; font-weight: 600; color: #C9CED2; }
+.made-in-tick { font-weight: 600; }
+p.made-in[data-made-in]:not([hidden]) { display: inline-flex; width: auto; max-width: max-content; }
+.brand img.logo { height: 44px; }
