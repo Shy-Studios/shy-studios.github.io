@@ -118,3 +118,13 @@ fieldset { border: 0; margin: 0; padding: 0; } legend { font-size: 15px; font-we
 .not-here { margin: 12px 0 0; padding: 8px 12px; border-radius: 10px; background: #FFF4E5; color: #6B4300; font-size: .95rem; display: inline-block; }
 .not-here[hidden], .chips[hidden] { display: none; }
 .langs[hidden] { display: none; }
+.brand img.logo { width: auto; height: 40px; border-radius: 0; }
+/* "Made in India" badge: only filled in and shown for India / Marathi (assets/i18n.js). */
+[data-made-in] { display: inline-flex; align-items: center; gap: 6px; }
+[data-made-in][hidden] { display: none; }
+[data-made-in] .flag { border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex: none; }
+.made-in { margin: 14px 0 0; padding: 6px 12px; border-radius: 999px; background: var(--card); box-shadow: 0 0 0 1px var(--line); font-size: 14px; font-weight: 600; color: var(--text2); }
+.made-in-foot { margin-left: 8px; font-size: 13px; font-weight: 600; color: #C9CED2; }
+.made-in-tick { font-weight: 600; }
+p.made-in[data-made-in]:not([hidden]) { display: inline-flex; width: auto; max-width: max-content; }
+.brand img.logo { height: 44px; }

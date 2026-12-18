@@ -42,7 +42,7 @@
       q4: "Can I use it outside India?", a4: "Yes. Pick your money sign from 30 currencies and use any phone number with its country code. The app starts in English outside India.",
       q5: "How do I change the language?", a5: "Tap the globe at the top of Home, or go to Settings \u2192 App language. The payslip can be sent in another language from the payslip screen.",
       cta_h: "Start your Ghar Diary today", cta_p: "Free on Google Play. Takes a minute to set up.",
-      foot_tag: "Simple, offline Android apps that do one job well.", foot_privacy: "Privacy policy", foot_ask: "Ask for your language",
+      made_in: "Made in India", foot_tag: "Simple, offline Android apps that do one job well.", foot_privacy: "Privacy policy", foot_ask: "Ask for your language",
       legal: "\u00a9 2026 Shy Studios. Ghar Diary\u2122 and Shy Studios\u2122. Google Play is a trademark of Google LLC.",
       home_title: "Shy Studios – simple, offline Android apps", home_desc: "Simple, offline Android apps by Shy Studios that do one job well.",
       home_h1: "Simple, offline Android apps", home_lead: "Small apps that do one job well, in your language, without a login.",
@@ -96,7 +96,7 @@
       q4: "क्या भारत के बाहर इस्तेमाल कर सकते हैं?", a4: "हाँ। 30 मुद्राओं में से अपना चिह्न चुनें और देश कोड के साथ कोई भी फ़ोन नंबर लिखें। भारत के बाहर ऐप English में शुरू होता है।",
       q5: "भाषा कैसे बदलें?", a5: "होम के ऊपर ग्लोब वाला बटन दबाएँ, या सेटिंग्स \u2192 ऐप की भाषा में जाएँ। वेतन पर्ची, पर्ची वाली स्क्रीन से दूसरी भाषा में भेजी जा सकती है।",
       cta_h: "आज ही अपनी Ghar Diary शुरू करें", cta_p: "Google Play पर मुफ़्त। शुरू करने में एक मिनट।",
-      foot_tag: "आसान, बिना इंटरनेट चलने वाले Android ऐप, जो एक काम अच्छे से करते हैं।", foot_privacy: "गोपनीयता नीति", foot_ask: "अपनी भाषा माँगें",
+      made_in: "भारत में बना", foot_tag: "आसान, बिना इंटरनेट चलने वाले Android ऐप, जो एक काम अच्छे से करते हैं।", foot_privacy: "गोपनीयता नीति", foot_ask: "अपनी भाषा माँगें",
       legal: "\u00a9 2026 Shy Studios. Ghar Diary\u2122 और Shy Studios\u2122. Google Play, Google LLC का ट्रेडमार्क है।",
       home_title: "Shy Studios – आसान, बिना इंटरनेट वाले Android ऐप", home_desc: "Shy Studios के आसान, बिना इंटरनेट चलने वाले Android ऐप।",
       home_h1: "आसान, बिना इंटरनेट वाले Android ऐप", home_lead: "छोटे ऐप जो एक काम अच्छे से करते हैं, आपकी भाषा में, बिना लॉगिन।",
@@ -150,7 +150,7 @@
       q4: "भारताबाहेर वापरता येईल का?", a4: "हो. 30 चलनांमधून तुमचे चिन्ह निवडा आणि देश कोडसह कोणताही फोन नंबर लिहा. भारताबाहेर ॲप English मध्ये सुरू होते.",
       q5: "भाषा कशी बदलायची?", a5: "होमच्या वरचे ग्लोबचे बटण दाबा, किंवा सेटिंग्ज \u2192 ॲपची भाषा मध्ये जा. पगार पावती, पावतीच्या स्क्रीनवरून दुसऱ्या भाषेत पाठवता येते.",
       cta_h: "आजच तुमची Ghar Diary सुरू करा", cta_p: "Google Play वर मोफत. सुरू करायला एक मिनिट.",
-      foot_tag: "एक काम चांगले करणारी सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स.", foot_privacy: "गोपनीयता धोरण", foot_ask: "तुमची भाषा मागा",
+      made_in: "भारतात बनलेले", foot_tag: "एक काम चांगले करणारी सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स.", foot_privacy: "गोपनीयता धोरण", foot_ask: "तुमची भाषा मागा",
       legal: "\u00a9 2026 Shy Studios. Ghar Diary\u2122 आणि Shy Studios\u2122. Google Play हा Google LLC चा ट्रेडमार्क आहे.",
       home_title: "Shy Studios – सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स", home_desc: "Shy Studios ची सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स.",
       home_h1: "सोपी, इंटरनेटशिवाय चालणारी Android ॲप्स", home_lead: "एक काम चांगले करणारी छोटी ॲप्स, तुमच्या भाषेत, लॉगिनशिवाय.",
@@ -204,6 +204,23 @@
   });
   if (knownPlace && !southAsia && !speaks && lang === "en") {
     document.querySelectorAll(".langs").forEach(function (el) { el.hidden = true; });
+  }
+
+  // "Made in India" badge (owner, 18 Dec 2026): only for visitors in India (time zone) or using Marathi
+  // (page or phone). Hindi alone doesn't count: it is also used outside India. Search and AI bots get the
+  // neutral page. Nothing is saved or sent.
+  var inIndia = /^Asia\/(Kolkata|Calcutta)$/.test(zone);
+  var marathi = lang === "mr" || (navigator.languages || [navigator.language || ""]).some(function (l) {
+    return String(l).slice(0, 2).toLowerCase() === "mr";
+  });
+  if (inIndia || marathi) {
+    var flag = '<svg class="flag" width="18" height="12" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/>' +
+      '<rect width="30" height="6.67" fill="#FF9933"/><rect y="13.33" width="30" height="6.67" fill="#138808"/>' +
+      '<circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width="0.8"/></svg>';
+    document.querySelectorAll("[data-made-in]").forEach(function (el) {
+      el.innerHTML = flag + "<span>" + (t.made_in || "Made in India") + "</span>";
+      el.hidden = false;
+    });
   }
 
   // The language switch: mark the current one, keep the rest of the address.
