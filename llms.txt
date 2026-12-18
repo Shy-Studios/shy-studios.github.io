@@ -1,6 +1,6 @@
 # Shy Studios
 
-> Simple, offline Android apps made in India by a small independent studio. No login, records stay on the phone.
+> Simple, offline Android apps by a small independent studio. No login, records stay on the phone.
 
 ## Ghar Diary
 
