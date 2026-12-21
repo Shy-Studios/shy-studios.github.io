@@ -1,0 +1,16 @@
+# Shy Studios
+
+> Simple, offline Android apps by a small independent studio. No login, records stay on the phone.
+
+## Ghar Diary
+
+Ghar Diary is a free Android app for homes that employ a maid, cook or driver (house help). It tracks leave days, advances and the monthly salary, and makes a payslip to share on WhatsApp. It works offline, needs no login, and is in English, Hindi and Marathi. Records stay on the user's phone. The free version starts with no ads; after that it shows one small ad at the bottom, never pop-up ads.
+
+- [Ghar Diary page](https://shy-studios.github.io/ghar-diary/): features, how it works, questions
+- [Google Play](https://play.google.com/store/apps/details?id=com.shystudios.ghardiary): download
+- [Privacy policy](https://shy-studios.github.io/ghar-diary/privacy.html)
+- [Ask for your language](https://shy-studios.github.io/ghar-diary/language.html)
+
+## Contact
+
+- Support: shystudios-support@googlegroups.com
